@@ -1,0 +1,43 @@
+users:
+  valid_user:
+    username: "standard_user"
+    password: "secret_sauce"
+  admin_user:
+    username: "admin_user"
+    password: "secret_sauce"
+  readonly_user:
+    username: "readonly_user"
+    password: "secret_sauce"
+ui_sites:
+  demo_portal:
+    base_url: "https://example.local/login"
+    mock_mode: true
+    username: "standard_user"
+    password: "secret_sauce"
+    username_selector: "[data-test-id='username']"
+    password_selector: "[data-test-id='password']"
+    submit_selector: "[data-test-id='login']"
+    dashboard_selector: "[data-test-id='dashboard-title']"
+    expected_dashboard_text: "Dashboard"
+  saucedemo:
+    base_url: "https://www.saucedemo.com/"
+    mock_mode: false
+    username: "standard_user"
+    password: "secret_sauce"
+    username_selector: "#user-name"
+    password_selector: "#password"
+    submit_selector: "#login-button"
+    dashboard_selector: ".app_logo"
+    expected_dashboard_text: "Swag Labs"
+  fallback_locator_template:
+    # Copy this profile as a starter when onboarding a new live website.
+    # Keep multiple locator strategies separated by "||" (first match wins).
+    base_url: "https://your-live-site.example/login"
+    mock_mode: false
+    username: "your_username"
+    password: "your_password"
+    username_selector: "frame=#app-shell-iframe::input[name='username'] || shadow=app-login::input[name='username'] || label=Username || placeholder=Email address || css=input[name='username'] || xpath=//input[@type='email']"
+    password_selector: "frame=#app-shell-iframe::input[type='password'] || shadow=app-login::input[type='password'] || label=Password || placeholder=Enter password || css=input[type='password'] || xpath=//input[@name='password']"
+    submit_selector: "frame=#app-shell-iframe::button[type='submit'] || shadow=app-login::button[type='submit'] || role=button|name=Sign in || text=Sign in || css=button[type='submit'] || xpath=//button[contains(., 'Sign in')] || js=document.querySelector('button[data-action=\"login\"]')"
+    dashboard_selector: "frame=#app-shell-iframe::h1.dashboard-title || shadow=app-shell::h1.dashboard-title || role=heading|name=Dashboard || text=Welcome || css=.dashboard-title || xpath=//h1[contains(., 'Dashboard')]"
+    expected_dashboard_text: "Dashboard"

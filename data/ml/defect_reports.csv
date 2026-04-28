@@ -1,0 +1,1201 @@
+report_id,defect_text,label
+DEF-5000,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,api-defect
+DEF-5001,ci node resource saturation impacts test run; request validation failed for optional field; sev high,ui-defect
+DEF-5002,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5003,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-5004,calibration register resets after firmware restart; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5005,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,api-defect
+DEF-5006,calibration register resets after firmware restart; request validation failed for optional field; sev high,hardware-defect
+DEF-5007,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,hardware-defect
+DEF-5008,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5009,database connection pool exhausted in qa; intermittent failure with stale cache; sev low,environment
+DEF-5010,seed user lacks expected privilege scope; request validation failed for optional field; sev low,test-data
+DEF-5011,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5012,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-5013,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev medium,api-defect
+DEF-5014,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,ui-defect
+DEF-5015,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5016,database connection pool exhausted in qa; timeout observed in nightly run; sev high,environment
+DEF-5017,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5018,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-5019,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5020,service restart loop from config drift; intermittent failure with stale cache; sev medium,environment
+DEF-5021,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5022,device ping ack delayed beyond threshold; state mismatch after retry logic; sev low,hardware-defect
+DEF-5023,schema mismatch in response payload for posts api; request validation failed for optional field; sev high,api-defect
+DEF-5024,input sanitization skipped for unicode payload; request validation failed for optional field; sev high,ui-defect
+DEF-5025,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,hardware-defect
+DEF-5026,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-5027,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5028,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev medium,test-data
+DEF-5029,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,test-data
+DEF-5030,seed user lacks expected privilege scope; state mismatch after retry logic; sev low,test-data
+DEF-5031,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5032,calibration register resets after firmware restart; intermittent failure with stale cache; sev high,api-defect
+DEF-5033,calibration register resets after firmware restart; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5034,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5035,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-5036,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5037,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-5038,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,api-defect
+DEF-5039,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,api-defect
+DEF-5040,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5041,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5042,database connection pool exhausted in qa; intermittent failure with stale cache; sev medium,environment
+DEF-5043,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev low,ui-defect
+DEF-5044,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-5045,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5046,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5047,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-5048,database connection pool exhausted in qa; request validation failed for optional field; sev medium,environment
+DEF-5049,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5050,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-5051,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,environment
+DEF-5052,ci node resource saturation impacts test run; state mismatch after retry logic; sev high,environment
+DEF-5053,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-5054,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5055,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-5056,serial handshake crc mismatch under load; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5057,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,environment
+DEF-5058,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5059,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5060,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5061,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-5062,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5063,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,ui-defect
+DEF-5064,seed user lacks expected privilege scope; state mismatch after retry logic; sev medium,test-data
+DEF-5065,calibration register resets after firmware restart; request validation failed for optional field; sev low,hardware-defect
+DEF-5066,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5067,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5068,service restart loop from config drift; state mismatch after retry logic; sev high,environment
+DEF-5069,data refresh generated duplicate identifiers; state mismatch after retry logic; sev high,test-data
+DEF-5070,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5071,fixture payload omits country code in setup; request validation failed for optional field; sev low,test-data
+DEF-5072,database connection pool exhausted in qa; intermittent failure with stale cache; sev medium,environment
+DEF-5073,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5074,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-5075,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,api-defect
+DEF-5076,seed user lacks expected privilege scope; timeout observed in nightly run; sev medium,test-data
+DEF-5077,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5078,ci node resource saturation impacts test run; state mismatch after retry logic; sev medium,environment
+DEF-5079,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5080,auth token parsing fails on refresh cycle; request validation failed for optional field; sev medium,api-defect
+DEF-5081,seed user lacks expected privilege scope; timeout observed in nightly run; sev medium,test-data
+DEF-5082,selector changed and login control is not visible; state mismatch after retry logic; sev high,ui-defect
+DEF-5083,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-5084,serial handshake crc mismatch under load; request validation failed for optional field; sev medium,api-defect
+DEF-5085,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5086,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5087,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,environment
+DEF-5088,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5089,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev low,environment
+DEF-5090,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-5091,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5092,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5093,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-5094,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5095,schema mismatch in response payload for posts api; request validation failed for optional field; sev high,api-defect
+DEF-5096,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,environment
+DEF-5097,selector changed and login control is not visible; state mismatch after retry logic; sev high,ui-defect
+DEF-5098,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5099,serial handshake crc mismatch under load; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5100,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5101,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5102,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5103,database connection pool exhausted in qa; request validation failed for optional field; sev high,environment
+DEF-5104,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,environment
+DEF-5105,ci node resource saturation impacts test run; timeout observed in nightly run; sev low,environment
+DEF-5106,calibration register resets after firmware restart; request validation failed for optional field; sev high,hardware-defect
+DEF-5107,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-5108,ci node resource saturation impacts test run; timeout observed in nightly run; sev low,environment
+DEF-5109,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5110,ci node resource saturation impacts test run; timeout observed in nightly run; sev low,environment
+DEF-5111,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,hardware-defect
+DEF-5112,seed user lacks expected privilege scope; request validation failed for optional field; sev low,test-data
+DEF-5113,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5114,seed user lacks expected privilege scope; request validation failed for optional field; sev high,test-data
+DEF-5115,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5116,device ping ack delayed beyond threshold; state mismatch after retry logic; sev low,ui-defect
+DEF-5117,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5118,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,hardware-defect
+DEF-5119,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-5120,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-5121,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5122,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5123,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,hardware-defect
+DEF-5124,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev high,api-defect
+DEF-5125,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5126,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev medium,api-defect
+DEF-5127,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5128,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,ui-defect
+DEF-5129,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5130,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-5131,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-5132,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-5133,service restart loop from config drift; intermittent failure with stale cache; sev low,environment
+DEF-5134,serial handshake crc mismatch under load; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5135,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5136,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5137,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev medium,api-defect
+DEF-5138,calibration register resets after firmware restart; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5139,selector changed and login control is not visible; intermittent failure with stale cache; sev low,ui-defect
+DEF-5140,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev high,ui-defect
+DEF-5141,serial handshake crc mismatch under load; state mismatch after retry logic; sev low,hardware-defect
+DEF-5142,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-5143,database connection pool exhausted in qa; request validation failed for optional field; sev medium,environment
+DEF-5144,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,api-defect
+DEF-5145,data refresh generated duplicate identifiers; request validation failed for optional field; sev high,test-data
+DEF-5146,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev medium,api-defect
+DEF-5147,seed user lacks expected privilege scope; request validation failed for optional field; sev high,test-data
+DEF-5148,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev high,api-defect
+DEF-5149,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5150,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev low,hardware-defect
+DEF-5151,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-5152,service restart loop from config drift; timeout observed in nightly run; sev low,api-defect
+DEF-5153,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-5154,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5155,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev medium,api-defect
+DEF-5156,selector changed and login control is not visible; state mismatch after retry logic; sev medium,ui-defect
+DEF-5157,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev low,api-defect
+DEF-5158,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5159,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5160,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5161,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5162,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,environment
+DEF-5163,serial handshake crc mismatch under load; request validation failed for optional field; sev medium,hardware-defect
+DEF-5164,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev low,ui-defect
+DEF-5165,serial handshake crc mismatch under load; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5166,fixture payload omits country code in setup; timeout observed in nightly run; sev high,api-defect
+DEF-5167,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev low,ui-defect
+DEF-5168,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5169,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,hardware-defect
+DEF-5170,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5171,database connection pool exhausted in qa; state mismatch after retry logic; sev medium,environment
+DEF-5172,selector changed and login control is not visible; state mismatch after retry logic; sev medium,environment
+DEF-5173,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5174,database connection pool exhausted in qa; timeout observed in nightly run; sev high,environment
+DEF-5175,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5176,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,api-defect
+DEF-5177,schema mismatch in response payload for posts api; timeout observed in nightly run; sev medium,api-defect
+DEF-5178,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,api-defect
+DEF-5179,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5180,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,test-data
+DEF-5181,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,api-defect
+DEF-5182,database connection pool exhausted in qa; state mismatch after retry logic; sev medium,test-data
+DEF-5183,database connection pool exhausted in qa; request validation failed for optional field; sev high,environment
+DEF-5184,ci node resource saturation impacts test run; request validation failed for optional field; sev low,environment
+DEF-5185,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,api-defect
+DEF-5186,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5187,selector changed and login control is not visible; intermittent failure with stale cache; sev high,environment
+DEF-5188,seed user lacks expected privilege scope; request validation failed for optional field; sev high,test-data
+DEF-5189,schema mismatch in response payload for posts api; request validation failed for optional field; sev high,api-defect
+DEF-5190,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5191,serial handshake crc mismatch under load; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5192,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5193,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,api-defect
+DEF-5194,fixture payload omits country code in setup; timeout observed in nightly run; sev medium,test-data
+DEF-5195,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-5196,service restart loop from config drift; timeout observed in nightly run; sev high,environment
+DEF-5197,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,hardware-defect
+DEF-5198,seed user lacks expected privilege scope; request validation failed for optional field; sev low,test-data
+DEF-5199,seed user lacks expected privilege scope; state mismatch after retry logic; sev low,test-data
+DEF-5200,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-5201,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-5202,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5203,serial handshake crc mismatch under load; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5204,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev high,api-defect
+DEF-5205,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5206,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-5207,device ping ack delayed beyond threshold; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5208,fixture payload omits country code in setup; timeout observed in nightly run; sev medium,test-data
+DEF-5209,database connection pool exhausted in qa; intermittent failure with stale cache; sev high,environment
+DEF-5210,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-5211,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5212,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-5213,service restart loop from config drift; request validation failed for optional field; sev low,environment
+DEF-5214,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-5215,device ping ack delayed beyond threshold; request validation failed for optional field; sev low,hardware-defect
+DEF-5216,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,test-data
+DEF-5217,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5218,serial handshake crc mismatch under load; request validation failed for optional field; sev low,hardware-defect
+DEF-5219,database connection pool exhausted in qa; request validation failed for optional field; sev medium,environment
+DEF-5220,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5221,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-5222,data refresh generated duplicate identifiers; timeout observed in nightly run; sev low,test-data
+DEF-5223,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,test-data
+DEF-5224,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5225,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5226,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5227,service restart loop from config drift; intermittent failure with stale cache; sev medium,environment
+DEF-5228,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5229,ci node resource saturation impacts test run; timeout observed in nightly run; sev high,environment
+DEF-5230,calibration register resets after firmware restart; timeout observed in nightly run; sev high,environment
+DEF-5231,ci node resource saturation impacts test run; request validation failed for optional field; sev high,environment
+DEF-5232,data refresh generated duplicate identifiers; timeout observed in nightly run; sev high,test-data
+DEF-5233,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5234,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5235,ci node resource saturation impacts test run; state mismatch after retry logic; sev medium,environment
+DEF-5236,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5237,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5238,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5239,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,api-defect
+DEF-5240,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-5241,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,test-data
+DEF-5242,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-5243,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5244,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-5245,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5246,serial handshake crc mismatch under load; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5247,serial handshake crc mismatch under load; state mismatch after retry logic; sev medium,ui-defect
+DEF-5248,selector changed and login control is not visible; intermittent failure with stale cache; sev low,ui-defect
+DEF-5249,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev high,api-defect
+DEF-5250,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5251,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,ui-defect
+DEF-5252,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5253,calibration register resets after firmware restart; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5254,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,api-defect
+DEF-5255,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5256,serial handshake crc mismatch under load; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5257,calibration register resets after firmware restart; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5258,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev low,ui-defect
+DEF-5259,service restart loop from config drift; intermittent failure with stale cache; sev medium,environment
+DEF-5260,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5261,input sanitization skipped for unicode payload; timeout observed in nightly run; sev high,hardware-defect
+DEF-5262,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-5263,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5264,database connection pool exhausted in qa; state mismatch after retry logic; sev low,environment
+DEF-5265,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5266,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-5267,database connection pool exhausted in qa; state mismatch after retry logic; sev low,environment
+DEF-5268,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-5269,service restart loop from config drift; intermittent failure with stale cache; sev low,environment
+DEF-5270,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev low,api-defect
+DEF-5271,serial handshake crc mismatch under load; request validation failed for optional field; sev high,hardware-defect
+DEF-5272,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,hardware-defect
+DEF-5273,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,api-defect
+DEF-5274,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5275,seed user lacks expected privilege scope; request validation failed for optional field; sev high,environment
+DEF-5276,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,api-defect
+DEF-5277,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5278,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,environment
+DEF-5279,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5280,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,test-data
+DEF-5281,ci node resource saturation impacts test run; timeout observed in nightly run; sev low,environment
+DEF-5282,serial handshake crc mismatch under load; state mismatch after retry logic; sev high,hardware-defect
+DEF-5283,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5284,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,hardware-defect
+DEF-5285,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5286,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-5287,service restart loop from config drift; state mismatch after retry logic; sev medium,environment
+DEF-5288,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5289,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,api-defect
+DEF-5290,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-5291,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5292,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,hardware-defect
+DEF-5293,schema mismatch in response payload for posts api; request validation failed for optional field; sev high,api-defect
+DEF-5294,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-5295,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5296,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5297,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5298,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,environment
+DEF-5299,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-5300,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,test-data
+DEF-5301,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5302,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,test-data
+DEF-5303,calibration register resets after firmware restart; request validation failed for optional field; sev medium,hardware-defect
+DEF-5304,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5305,ci node resource saturation impacts test run; request validation failed for optional field; sev low,environment
+DEF-5306,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5307,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,test-data
+DEF-5308,database connection pool exhausted in qa; intermittent failure with stale cache; sev medium,environment
+DEF-5309,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5310,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,test-data
+DEF-5311,serial handshake crc mismatch under load; state mismatch after retry logic; sev high,hardware-defect
+DEF-5312,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-5313,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5314,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5315,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5316,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev high,ui-defect
+DEF-5317,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5318,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev low,api-defect
+DEF-5319,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,test-data
+DEF-5320,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5321,serial handshake crc mismatch under load; state mismatch after retry logic; sev low,hardware-defect
+DEF-5322,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5323,database connection pool exhausted in qa; state mismatch after retry logic; sev high,environment
+DEF-5324,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5325,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,environment
+DEF-5326,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,api-defect
+DEF-5327,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,test-data
+DEF-5328,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5329,service restart loop from config drift; timeout observed in nightly run; sev high,environment
+DEF-5330,fixture payload omits country code in setup; timeout observed in nightly run; sev low,test-data
+DEF-5331,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5332,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5333,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5334,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5335,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,test-data
+DEF-5336,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5337,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5338,input sanitization skipped for unicode payload; timeout observed in nightly run; sev high,ui-defect
+DEF-5339,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev low,test-data
+DEF-5340,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5341,input sanitization skipped for unicode payload; timeout observed in nightly run; sev high,ui-defect
+DEF-5342,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,hardware-defect
+DEF-5343,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5344,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-5345,auth token parsing fails on refresh cycle; request validation failed for optional field; sev medium,api-defect
+DEF-5346,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-5347,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,api-defect
+DEF-5348,fixture payload omits country code in setup; request validation failed for optional field; sev low,test-data
+DEF-5349,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,api-defect
+DEF-5350,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5351,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5352,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,hardware-defect
+DEF-5353,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-5354,ci node resource saturation impacts test run; timeout observed in nightly run; sev high,environment
+DEF-5355,input sanitization skipped for unicode payload; request validation failed for optional field; sev high,ui-defect
+DEF-5356,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-5357,selector changed and login control is not visible; state mismatch after retry logic; sev low,ui-defect
+DEF-5358,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5359,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-5360,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5361,input sanitization skipped for unicode payload; request validation failed for optional field; sev medium,ui-defect
+DEF-5362,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5363,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-5364,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5365,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,hardware-defect
+DEF-5366,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-5367,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5368,service restart loop from config drift; timeout observed in nightly run; sev high,environment
+DEF-5369,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5370,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev low,api-defect
+DEF-5371,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5372,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5373,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5374,data refresh generated duplicate identifiers; state mismatch after retry logic; sev medium,test-data
+DEF-5375,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-5376,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,api-defect
+DEF-5377,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5378,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev medium,api-defect
+DEF-5379,database connection pool exhausted in qa; intermittent failure with stale cache; sev high,environment
+DEF-5380,serial handshake crc mismatch under load; state mismatch after retry logic; sev high,hardware-defect
+DEF-5381,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5382,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev medium,test-data
+DEF-5383,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5384,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5385,input sanitization skipped for unicode payload; request validation failed for optional field; sev medium,ui-defect
+DEF-5386,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,test-data
+DEF-5387,service restart loop from config drift; intermittent failure with stale cache; sev low,environment
+DEF-5388,calibration register resets after firmware restart; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5389,serial handshake crc mismatch under load; request validation failed for optional field; sev high,hardware-defect
+DEF-5390,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5391,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5392,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,test-data
+DEF-5393,calibration register resets after firmware restart; timeout observed in nightly run; sev high,hardware-defect
+DEF-5394,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5395,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5396,data refresh generated duplicate identifiers; request validation failed for optional field; sev medium,test-data
+DEF-5397,seed user lacks expected privilege scope; intermittent failure with stale cache; sev high,test-data
+DEF-5398,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,environment
+DEF-5399,seed user lacks expected privilege scope; intermittent failure with stale cache; sev high,test-data
+DEF-5400,ci node resource saturation impacts test run; request validation failed for optional field; sev low,hardware-defect
+DEF-5401,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5402,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-5403,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev low,ui-defect
+DEF-5404,seed user lacks expected privilege scope; state mismatch after retry logic; sev low,test-data
+DEF-5405,database connection pool exhausted in qa; timeout observed in nightly run; sev high,environment
+DEF-5406,selector changed and login control is not visible; state mismatch after retry logic; sev low,ui-defect
+DEF-5407,serial handshake crc mismatch under load; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5408,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev medium,api-defect
+DEF-5409,selector changed and login control is not visible; timeout observed in nightly run; sev medium,ui-defect
+DEF-5410,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5411,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5412,fixture payload omits country code in setup; timeout observed in nightly run; sev low,test-data
+DEF-5413,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5414,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5415,input sanitization skipped for unicode payload; request validation failed for optional field; sev medium,ui-defect
+DEF-5416,fixture payload omits country code in setup; request validation failed for optional field; sev high,test-data
+DEF-5417,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5418,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,test-data
+DEF-5419,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev medium,api-defect
+DEF-5420,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5421,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5422,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev high,api-defect
+DEF-5423,data refresh generated duplicate identifiers; request validation failed for optional field; sev medium,hardware-defect
+DEF-5424,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-5425,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,test-data
+DEF-5426,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5427,selector changed and login control is not visible; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5428,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5429,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev low,test-data
+DEF-5430,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5431,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5432,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5433,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5434,seed user lacks expected privilege scope; timeout observed in nightly run; sev medium,test-data
+DEF-5435,database connection pool exhausted in qa; intermittent failure with stale cache; sev low,environment
+DEF-5436,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5437,calibration register resets after firmware restart; request validation failed for optional field; sev high,hardware-defect
+DEF-5438,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5439,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5440,fixture payload omits country code in setup; timeout observed in nightly run; sev low,test-data
+DEF-5441,serial handshake crc mismatch under load; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5442,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,hardware-defect
+DEF-5443,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5444,input sanitization skipped for unicode payload; request validation failed for optional field; sev high,ui-defect
+DEF-5445,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5446,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev low,environment
+DEF-5447,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-5448,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5449,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-5450,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5451,ci node resource saturation impacts test run; request validation failed for optional field; sev high,ui-defect
+DEF-5452,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,api-defect
+DEF-5453,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev high,ui-defect
+DEF-5454,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5455,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5456,selector changed and login control is not visible; state mismatch after retry logic; sev high,hardware-defect
+DEF-5457,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev low,api-defect
+DEF-5458,fixture payload omits country code in setup; timeout observed in nightly run; sev medium,test-data
+DEF-5459,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,hardware-defect
+DEF-5460,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5461,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,environment
+DEF-5462,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5463,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5464,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev low,api-defect
+DEF-5465,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,api-defect
+DEF-5466,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5467,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,api-defect
+DEF-5468,device ping ack delayed beyond threshold; state mismatch after retry logic; sev low,hardware-defect
+DEF-5469,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5470,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-5471,calibration register resets after firmware restart; timeout observed in nightly run; sev low,hardware-defect
+DEF-5472,fixture payload omits country code in setup; state mismatch after retry logic; sev low,test-data
+DEF-5473,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5474,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5475,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev medium,api-defect
+DEF-5476,fixture payload omits country code in setup; intermittent failure with stale cache; sev low,test-data
+DEF-5477,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-5478,calibration register resets after firmware restart; state mismatch after retry logic; sev high,hardware-defect
+DEF-5479,database connection pool exhausted in qa; intermittent failure with stale cache; sev medium,environment
+DEF-5480,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev low,api-defect
+DEF-5481,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,api-defect
+DEF-5482,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5483,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5484,database connection pool exhausted in qa; intermittent failure with stale cache; sev medium,environment
+DEF-5485,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,environment
+DEF-5486,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5487,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-5488,fixture payload omits country code in setup; state mismatch after retry logic; sev low,test-data
+DEF-5489,serial handshake crc mismatch under load; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5490,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,environment
+DEF-5491,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5492,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5493,seed user lacks expected privilege scope; timeout observed in nightly run; sev medium,test-data
+DEF-5494,calibration register resets after firmware restart; timeout observed in nightly run; sev low,hardware-defect
+DEF-5495,schema mismatch in response payload for posts api; timeout observed in nightly run; sev medium,api-defect
+DEF-5496,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,ui-defect
+DEF-5497,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5498,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,test-data
+DEF-5499,calibration register resets after firmware restart; timeout observed in nightly run; sev high,hardware-defect
+DEF-5500,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5501,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-5502,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5503,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,ui-defect
+DEF-5504,selector changed and login control is not visible; timeout observed in nightly run; sev high,ui-defect
+DEF-5505,seed user lacks expected privilege scope; intermittent failure with stale cache; sev high,test-data
+DEF-5506,serial handshake crc mismatch under load; request validation failed for optional field; sev low,hardware-defect
+DEF-5507,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,test-data
+DEF-5508,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-5509,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5510,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5511,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-5512,data refresh generated duplicate identifiers; state mismatch after retry logic; sev high,test-data
+DEF-5513,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,api-defect
+DEF-5514,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5515,selector changed and login control is not visible; intermittent failure with stale cache; sev high,ui-defect
+DEF-5516,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,hardware-defect
+DEF-5517,selector changed and login control is not visible; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5518,service restart loop from config drift; state mismatch after retry logic; sev medium,environment
+DEF-5519,input sanitization skipped for unicode payload; request validation failed for optional field; sev medium,ui-defect
+DEF-5520,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-5521,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev low,ui-defect
+DEF-5522,fixture payload omits country code in setup; request validation failed for optional field; sev high,test-data
+DEF-5523,data refresh generated duplicate identifiers; timeout observed in nightly run; sev low,test-data
+DEF-5524,fixture payload omits country code in setup; timeout observed in nightly run; sev low,test-data
+DEF-5525,service restart loop from config drift; intermittent failure with stale cache; sev low,environment
+DEF-5526,selector changed and login control is not visible; state mismatch after retry logic; sev high,ui-defect
+DEF-5527,ci node resource saturation impacts test run; state mismatch after retry logic; sev high,hardware-defect
+DEF-5528,selector changed and login control is not visible; state mismatch after retry logic; sev high,ui-defect
+DEF-5529,database connection pool exhausted in qa; intermittent failure with stale cache; sev medium,environment
+DEF-5530,service restart loop from config drift; state mismatch after retry logic; sev high,environment
+DEF-5531,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,ui-defect
+DEF-5532,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5533,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5534,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,api-defect
+DEF-5535,selector changed and login control is not visible; state mismatch after retry logic; sev high,ui-defect
+DEF-5536,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,environment
+DEF-5537,ci node resource saturation impacts test run; state mismatch after retry logic; sev medium,environment
+DEF-5538,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-5539,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,ui-defect
+DEF-5540,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-5541,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5542,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5543,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,environment
+DEF-5544,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5545,service restart loop from config drift; request validation failed for optional field; sev low,hardware-defect
+DEF-5546,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,api-defect
+DEF-5547,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,environment
+DEF-5548,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5549,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5550,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,api-defect
+DEF-5551,serial handshake crc mismatch under load; request validation failed for optional field; sev low,test-data
+DEF-5552,fixture payload omits country code in setup; request validation failed for optional field; sev high,test-data
+DEF-5553,service restart loop from config drift; timeout observed in nightly run; sev high,test-data
+DEF-5554,seed user lacks expected privilege scope; state mismatch after retry logic; sev medium,test-data
+DEF-5555,fixture payload omits country code in setup; intermittent failure with stale cache; sev low,test-data
+DEF-5556,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5557,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,api-defect
+DEF-5558,ci node resource saturation impacts test run; state mismatch after retry logic; sev high,environment
+DEF-5559,device ping ack delayed beyond threshold; request validation failed for optional field; sev low,hardware-defect
+DEF-5560,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,api-defect
+DEF-5561,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5562,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,api-defect
+DEF-5563,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5564,ci node resource saturation impacts test run; state mismatch after retry logic; sev medium,environment
+DEF-5565,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5566,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-5567,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5568,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-5569,serial handshake crc mismatch under load; request validation failed for optional field; sev high,hardware-defect
+DEF-5570,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev high,ui-defect
+DEF-5571,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5572,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5573,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-5574,input sanitization skipped for unicode payload; request validation failed for optional field; sev medium,hardware-defect
+DEF-5575,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-5576,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,environment
+DEF-5577,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-5578,serial handshake crc mismatch under load; state mismatch after retry logic; sev low,hardware-defect
+DEF-5579,device ping ack delayed beyond threshold; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5580,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-5581,input sanitization skipped for unicode payload; timeout observed in nightly run; sev high,ui-defect
+DEF-5582,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5583,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,hardware-defect
+DEF-5584,selector changed and login control is not visible; timeout observed in nightly run; sev high,ui-defect
+DEF-5585,seed user lacks expected privilege scope; request validation failed for optional field; sev low,test-data
+DEF-5586,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5587,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5588,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-5589,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-5590,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev high,api-defect
+DEF-5591,selector changed and login control is not visible; intermittent failure with stale cache; sev high,ui-defect
+DEF-5592,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,hardware-defect
+DEF-5593,service restart loop from config drift; request validation failed for optional field; sev low,environment
+DEF-5594,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5595,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5596,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5597,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5598,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-5599,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev high,api-defect
+DEF-5600,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5601,selector changed and login control is not visible; request validation failed for optional field; sev low,ui-defect
+DEF-5602,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev high,test-data
+DEF-5603,calibration register resets after firmware restart; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5604,selector changed and login control is not visible; intermittent failure with stale cache; sev low,ui-defect
+DEF-5605,serial handshake crc mismatch under load; request validation failed for optional field; sev low,ui-defect
+DEF-5606,database connection pool exhausted in qa; intermittent failure with stale cache; sev high,environment
+DEF-5607,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5608,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5609,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-5610,schema mismatch in response payload for posts api; timeout observed in nightly run; sev medium,api-defect
+DEF-5611,serial handshake crc mismatch under load; request validation failed for optional field; sev medium,hardware-defect
+DEF-5612,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-5613,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-5614,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-5615,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5616,device ping ack delayed beyond threshold; state mismatch after retry logic; sev high,hardware-defect
+DEF-5617,data refresh generated duplicate identifiers; timeout observed in nightly run; sev medium,test-data
+DEF-5618,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-5619,fixture payload omits country code in setup; timeout observed in nightly run; sev low,test-data
+DEF-5620,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5621,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5622,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5623,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5624,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev high,api-defect
+DEF-5625,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,test-data
+DEF-5626,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5627,fixture payload omits country code in setup; request validation failed for optional field; sev medium,environment
+DEF-5628,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5629,database connection pool exhausted in qa; intermittent failure with stale cache; sev high,environment
+DEF-5630,data refresh generated duplicate identifiers; timeout observed in nightly run; sev high,test-data
+DEF-5631,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,hardware-defect
+DEF-5632,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5633,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,ui-defect
+DEF-5634,schema mismatch in response payload for posts api; timeout observed in nightly run; sev low,environment
+DEF-5635,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-5636,seed user lacks expected privilege scope; state mismatch after retry logic; sev medium,test-data
+DEF-5637,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-5638,fixture payload omits country code in setup; timeout observed in nightly run; sev medium,test-data
+DEF-5639,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-5640,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5641,ci node resource saturation impacts test run; request validation failed for optional field; sev low,environment
+DEF-5642,seed user lacks expected privilege scope; state mismatch after retry logic; sev low,test-data
+DEF-5643,calibration register resets after firmware restart; intermittent failure with stale cache; sev low,environment
+DEF-5644,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5645,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-5646,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-5647,input sanitization skipped for unicode payload; request validation failed for optional field; sev medium,hardware-defect
+DEF-5648,seed user lacks expected privilege scope; request validation failed for optional field; sev low,test-data
+DEF-5649,data refresh generated duplicate identifiers; timeout observed in nightly run; sev medium,test-data
+DEF-5650,database connection pool exhausted in qa; request validation failed for optional field; sev low,environment
+DEF-5651,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,test-data
+DEF-5652,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5653,ci node resource saturation impacts test run; state mismatch after retry logic; sev high,environment
+DEF-5654,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-5655,schema mismatch in response payload for posts api; request validation failed for optional field; sev high,api-defect
+DEF-5656,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-5657,data refresh generated duplicate identifiers; request validation failed for optional field; sev medium,test-data
+DEF-5658,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-5659,schema mismatch in response payload for posts api; request validation failed for optional field; sev high,api-defect
+DEF-5660,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5661,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-5662,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5663,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5664,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,hardware-defect
+DEF-5665,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-5666,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-5667,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,api-defect
+DEF-5668,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5669,selector changed and login control is not visible; timeout observed in nightly run; sev high,environment
+DEF-5670,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev high,test-data
+DEF-5671,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5672,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5673,seed user lacks expected privilege scope; timeout observed in nightly run; sev medium,test-data
+DEF-5674,service restart loop from config drift; timeout observed in nightly run; sev high,hardware-defect
+DEF-5675,calibration register resets after firmware restart; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5676,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5677,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-5678,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5679,service restart loop from config drift; timeout observed in nightly run; sev high,environment
+DEF-5680,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5681,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-5682,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev low,ui-defect
+DEF-5683,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5684,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-5685,calibration register resets after firmware restart; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5686,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-5687,serial handshake crc mismatch under load; request validation failed for optional field; sev low,hardware-defect
+DEF-5688,database connection pool exhausted in qa; state mismatch after retry logic; sev low,environment
+DEF-5689,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-5690,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5691,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5692,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5693,schema mismatch in response payload for posts api; timeout observed in nightly run; sev medium,api-defect
+DEF-5694,selector changed and login control is not visible; state mismatch after retry logic; sev medium,ui-defect
+DEF-5695,database connection pool exhausted in qa; intermittent failure with stale cache; sev low,environment
+DEF-5696,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-5697,serial handshake crc mismatch under load; request validation failed for optional field; sev high,hardware-defect
+DEF-5698,ci node resource saturation impacts test run; request validation failed for optional field; sev low,environment
+DEF-5699,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5700,serial handshake crc mismatch under load; request validation failed for optional field; sev medium,environment
+DEF-5701,database connection pool exhausted in qa; state mismatch after retry logic; sev high,environment
+DEF-5702,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev high,api-defect
+DEF-5703,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5704,service restart loop from config drift; state mismatch after retry logic; sev medium,environment
+DEF-5705,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5706,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-5707,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,api-defect
+DEF-5708,ci node resource saturation impacts test run; intermittent failure with stale cache; sev medium,environment
+DEF-5709,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-5710,calibration register resets after firmware restart; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5711,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5712,serial handshake crc mismatch under load; request validation failed for optional field; sev low,hardware-defect
+DEF-5713,input sanitization skipped for unicode payload; state mismatch after retry logic; sev low,ui-defect
+DEF-5714,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5715,selector changed and login control is not visible; intermittent failure with stale cache; sev high,api-defect
+DEF-5716,fixture payload omits country code in setup; timeout observed in nightly run; sev low,test-data
+DEF-5717,selector changed and login control is not visible; intermittent failure with stale cache; sev low,ui-defect
+DEF-5718,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5719,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-5720,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev medium,api-defect
+DEF-5721,database connection pool exhausted in qa; intermittent failure with stale cache; sev low,environment
+DEF-5722,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev low,ui-defect
+DEF-5723,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-5724,calibration register resets after firmware restart; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5725,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5726,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5727,calibration register resets after firmware restart; state mismatch after retry logic; sev high,hardware-defect
+DEF-5728,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5729,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5730,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5731,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-5732,service restart loop from config drift; request validation failed for optional field; sev medium,environment
+DEF-5733,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-5734,calibration register resets after firmware restart; request validation failed for optional field; sev low,hardware-defect
+DEF-5735,selector changed and login control is not visible; intermittent failure with stale cache; sev high,api-defect
+DEF-5736,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5737,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5738,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5739,device ping ack delayed beyond threshold; state mismatch after retry logic; sev low,hardware-defect
+DEF-5740,data refresh generated duplicate identifiers; request validation failed for optional field; sev medium,test-data
+DEF-5741,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5742,serial handshake crc mismatch under load; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5743,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5744,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-5745,fixture payload omits country code in setup; intermittent failure with stale cache; sev medium,test-data
+DEF-5746,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5747,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,api-defect
+DEF-5748,selector changed and login control is not visible; state mismatch after retry logic; sev high,ui-defect
+DEF-5749,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,ui-defect
+DEF-5750,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev medium,environment
+DEF-5751,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,api-defect
+DEF-5752,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-5753,calibration register resets after firmware restart; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5754,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,api-defect
+DEF-5755,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5756,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev low,ui-defect
+DEF-5757,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5758,selector changed and login control is not visible; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5759,serial handshake crc mismatch under load; request validation failed for optional field; sev low,test-data
+DEF-5760,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5761,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-5762,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5763,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-5764,service restart loop from config drift; state mismatch after retry logic; sev high,api-defect
+DEF-5765,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,api-defect
+DEF-5766,seed user lacks expected privilege scope; request validation failed for optional field; sev low,api-defect
+DEF-5767,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5768,serial handshake crc mismatch under load; request validation failed for optional field; sev low,hardware-defect
+DEF-5769,database connection pool exhausted in qa; state mismatch after retry logic; sev high,environment
+DEF-5770,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5771,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-5772,ci node resource saturation impacts test run; request validation failed for optional field; sev high,environment
+DEF-5773,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5774,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5775,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev low,ui-defect
+DEF-5776,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5777,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,hardware-defect
+DEF-5778,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5779,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev low,test-data
+DEF-5780,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5781,data refresh generated duplicate identifiers; timeout observed in nightly run; sev high,test-data
+DEF-5782,fixture payload omits country code in setup; request validation failed for optional field; sev high,test-data
+DEF-5783,selector changed and login control is not visible; intermittent failure with stale cache; sev low,ui-defect
+DEF-5784,data refresh generated duplicate identifiers; timeout observed in nightly run; sev medium,test-data
+DEF-5785,ci node resource saturation impacts test run; state mismatch after retry logic; sev medium,environment
+DEF-5786,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,environment
+DEF-5787,selector changed and login control is not visible; timeout observed in nightly run; sev medium,ui-defect
+DEF-5788,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5789,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,test-data
+DEF-5790,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev medium,api-defect
+DEF-5791,service restart loop from config drift; request validation failed for optional field; sev low,environment
+DEF-5792,serial handshake crc mismatch under load; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5793,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,api-defect
+DEF-5794,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,test-data
+DEF-5795,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-5796,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,hardware-defect
+DEF-5797,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5798,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,ui-defect
+DEF-5799,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev high,test-data
+DEF-5800,device ping ack delayed beyond threshold; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5801,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev low,api-defect
+DEF-5802,database connection pool exhausted in qa; state mismatch after retry logic; sev low,test-data
+DEF-5803,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5804,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev high,api-defect
+DEF-5805,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5806,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5807,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5808,ci node resource saturation impacts test run; timeout observed in nightly run; sev low,test-data
+DEF-5809,calibration register resets after firmware restart; state mismatch after retry logic; sev low,hardware-defect
+DEF-5810,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev high,test-data
+DEF-5811,service restart loop from config drift; request validation failed for optional field; sev low,environment
+DEF-5812,ci node resource saturation impacts test run; request validation failed for optional field; sev low,hardware-defect
+DEF-5813,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,environment
+DEF-5814,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5815,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-5816,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-5817,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev low,ui-defect
+DEF-5818,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5819,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5820,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,api-defect
+DEF-5821,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5822,database connection pool exhausted in qa; state mismatch after retry logic; sev medium,environment
+DEF-5823,data refresh generated duplicate identifiers; timeout observed in nightly run; sev low,test-data
+DEF-5824,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5825,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-5826,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev medium,api-defect
+DEF-5827,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5828,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev low,test-data
+DEF-5829,seed user lacks expected privilege scope; state mismatch after retry logic; sev low,test-data
+DEF-5830,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,ui-defect
+DEF-5831,database connection pool exhausted in qa; request validation failed for optional field; sev low,environment
+DEF-5832,ci node resource saturation impacts test run; request validation failed for optional field; sev high,environment
+DEF-5833,selector changed and login control is not visible; timeout observed in nightly run; sev medium,ui-defect
+DEF-5834,data refresh generated duplicate identifiers; intermittent failure with stale cache; sev medium,test-data
+DEF-5835,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5836,data refresh generated duplicate identifiers; state mismatch after retry logic; sev low,test-data
+DEF-5837,selector changed and login control is not visible; state mismatch after retry logic; sev low,ui-defect
+DEF-5838,serial handshake crc mismatch under load; state mismatch after retry logic; sev high,hardware-defect
+DEF-5839,service restart loop from config drift; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5840,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5841,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-5842,database connection pool exhausted in qa; state mismatch after retry logic; sev medium,api-defect
+DEF-5843,calibration register resets after firmware restart; request validation failed for optional field; sev medium,hardware-defect
+DEF-5844,ci node resource saturation impacts test run; timeout observed in nightly run; sev high,environment
+DEF-5845,database connection pool exhausted in qa; state mismatch after retry logic; sev high,hardware-defect
+DEF-5846,seed user lacks expected privilege scope; timeout observed in nightly run; sev medium,test-data
+DEF-5847,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5848,fixture payload omits country code in setup; state mismatch after retry logic; sev low,test-data
+DEF-5849,data refresh generated duplicate identifiers; request validation failed for optional field; sev medium,environment
+DEF-5850,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev high,api-defect
+DEF-5851,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5852,database connection pool exhausted in qa; request validation failed for optional field; sev low,ui-defect
+DEF-5853,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-5854,service restart loop from config drift; state mismatch after retry logic; sev high,ui-defect
+DEF-5855,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-5856,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev medium,api-defect
+DEF-5857,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5858,fixture payload omits country code in setup; timeout observed in nightly run; sev medium,test-data
+DEF-5859,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev high,ui-defect
+DEF-5860,fixture payload omits country code in setup; request validation failed for optional field; sev high,test-data
+DEF-5861,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5862,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,hardware-defect
+DEF-5863,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5864,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5865,selector changed and login control is not visible; intermittent failure with stale cache; sev high,ui-defect
+DEF-5866,selector changed and login control is not visible; state mismatch after retry logic; sev medium,ui-defect
+DEF-5867,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-5868,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5869,serial handshake crc mismatch under load; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5870,calibration register resets after firmware restart; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5871,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5872,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5873,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-5874,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,api-defect
+DEF-5875,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5876,selector changed and login control is not visible; timeout observed in nightly run; sev medium,ui-defect
+DEF-5877,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5878,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-5879,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev high,api-defect
+DEF-5880,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-5881,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-5882,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-5883,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5884,service restart loop from config drift; timeout observed in nightly run; sev high,environment
+DEF-5885,database connection pool exhausted in qa; request validation failed for optional field; sev high,environment
+DEF-5886,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-5887,calibration register resets after firmware restart; timeout observed in nightly run; sev high,environment
+DEF-5888,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-5889,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5890,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5891,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5892,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-5893,service restart loop from config drift; timeout observed in nightly run; sev low,ui-defect
+DEF-5894,database connection pool exhausted in qa; timeout observed in nightly run; sev high,environment
+DEF-5895,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-5896,service restart loop from config drift; state mismatch after retry logic; sev medium,environment
+DEF-5897,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-5898,database connection pool exhausted in qa; state mismatch after retry logic; sev high,environment
+DEF-5899,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-5900,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-5901,data refresh generated duplicate identifiers; request validation failed for optional field; sev high,test-data
+DEF-5902,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5903,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-5904,calibration register resets after firmware restart; request validation failed for optional field; sev medium,hardware-defect
+DEF-5905,data refresh generated duplicate identifiers; timeout observed in nightly run; sev low,test-data
+DEF-5906,selector changed and login control is not visible; state mismatch after retry logic; sev medium,ui-defect
+DEF-5907,service restart loop from config drift; intermittent failure with stale cache; sev low,environment
+DEF-5908,ci node resource saturation impacts test run; state mismatch after retry logic; sev medium,environment
+DEF-5909,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev low,api-defect
+DEF-5910,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-5911,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev high,test-data
+DEF-5912,service restart loop from config drift; state mismatch after retry logic; sev high,environment
+DEF-5913,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,test-data
+DEF-5914,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev low,environment
+DEF-5915,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5916,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev high,api-defect
+DEF-5917,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-5918,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5919,database connection pool exhausted in qa; state mismatch after retry logic; sev high,environment
+DEF-5920,selector changed and login control is not visible; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5921,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5922,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-5923,device ping ack delayed beyond threshold; state mismatch after retry logic; sev medium,hardware-defect
+DEF-5924,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-5925,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-5926,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5927,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-5928,service restart loop from config drift; state mismatch after retry logic; sev high,environment
+DEF-5929,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5930,database connection pool exhausted in qa; intermittent failure with stale cache; sev high,ui-defect
+DEF-5931,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,test-data
+DEF-5932,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-5933,device ping ack delayed beyond threshold; request validation failed for optional field; sev low,api-defect
+DEF-5934,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-5935,seed user lacks expected privilege scope; request validation failed for optional field; sev low,test-data
+DEF-5936,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,test-data
+DEF-5937,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-5938,service restart loop from config drift; request validation failed for optional field; sev medium,environment
+DEF-5939,service restart loop from config drift; intermittent failure with stale cache; sev medium,environment
+DEF-5940,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev low,api-defect
+DEF-5941,calibration register resets after firmware restart; request validation failed for optional field; sev medium,hardware-defect
+DEF-5942,database connection pool exhausted in qa; request validation failed for optional field; sev medium,environment
+DEF-5943,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-5944,calibration register resets after firmware restart; request validation failed for optional field; sev high,hardware-defect
+DEF-5945,serial handshake crc mismatch under load; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5946,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,test-data
+DEF-5947,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-5948,service restart loop from config drift; timeout observed in nightly run; sev medium,test-data
+DEF-5949,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev low,api-defect
+DEF-5950,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,test-data
+DEF-5951,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-5952,seed user lacks expected privilege scope; intermittent failure with stale cache; sev high,test-data
+DEF-5953,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5954,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,api-defect
+DEF-5955,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev high,api-defect
+DEF-5956,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev high,api-defect
+DEF-5957,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-5958,selector changed and login control is not visible; intermittent failure with stale cache; sev medium,ui-defect
+DEF-5959,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-5960,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-5961,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-5962,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev high,api-defect
+DEF-5963,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-5964,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-5965,seed user lacks expected privilege scope; state mismatch after retry logic; sev low,test-data
+DEF-5966,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-5967,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev low,api-defect
+DEF-5968,database connection pool exhausted in qa; request validation failed for optional field; sev low,environment
+DEF-5969,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev medium,api-defect
+DEF-5970,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-5971,seed user lacks expected privilege scope; intermittent failure with stale cache; sev high,test-data
+DEF-5972,fixture payload omits country code in setup; intermittent failure with stale cache; sev high,test-data
+DEF-5973,data refresh generated duplicate identifiers; state mismatch after retry logic; sev medium,test-data
+DEF-5974,service restart loop from config drift; request validation failed for optional field; sev low,environment
+DEF-5975,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5976,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5977,calibration register resets after firmware restart; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-5978,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-5979,schema mismatch in response payload for posts api; request validation failed for optional field; sev low,api-defect
+DEF-5980,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-5981,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-5982,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-5983,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-5984,service restart loop from config drift; request validation failed for optional field; sev high,environment
+DEF-5985,input sanitization skipped for unicode payload; request validation failed for optional field; sev high,ui-defect
+DEF-5986,selector changed and login control is not visible; request validation failed for optional field; sev medium,api-defect
+DEF-5987,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-5988,database connection pool exhausted in qa; timeout observed in nightly run; sev high,environment
+DEF-5989,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev low,api-defect
+DEF-5990,data refresh generated duplicate identifiers; state mismatch after retry logic; sev medium,test-data
+DEF-5991,calibration register resets after firmware restart; timeout observed in nightly run; sev high,hardware-defect
+DEF-5992,database connection pool exhausted in qa; timeout observed in nightly run; sev high,environment
+DEF-5993,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev low,test-data
+DEF-5994,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev high,ui-defect
+DEF-5995,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-5996,selector changed and login control is not visible; timeout observed in nightly run; sev low,ui-defect
+DEF-5997,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev low,api-defect
+DEF-5998,serial handshake crc mismatch under load; request validation failed for optional field; sev low,hardware-defect
+DEF-5999,selector changed and login control is not visible; intermittent failure with stale cache; sev low,ui-defect
+DEF-6000,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev high,ui-defect
+DEF-6001,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev medium,ui-defect
+DEF-6002,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev high,api-defect
+DEF-6003,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-6004,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-6005,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-6006,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-6007,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-6008,database connection pool exhausted in qa; state mismatch after retry logic; sev medium,environment
+DEF-6009,data refresh generated duplicate identifiers; state mismatch after retry logic; sev low,test-data
+DEF-6010,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-6011,service restart loop from config drift; timeout observed in nightly run; sev low,hardware-defect
+DEF-6012,input sanitization skipped for unicode payload; timeout observed in nightly run; sev medium,ui-defect
+DEF-6013,calibration register resets after firmware restart; state mismatch after retry logic; sev medium,hardware-defect
+DEF-6014,calibration register resets after firmware restart; timeout observed in nightly run; sev low,hardware-defect
+DEF-6015,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,hardware-defect
+DEF-6016,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev high,hardware-defect
+DEF-6017,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,api-defect
+DEF-6018,input sanitization skipped for unicode payload; timeout observed in nightly run; sev high,ui-defect
+DEF-6019,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-6020,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-6021,service restart loop from config drift; request validation failed for optional field; sev medium,environment
+DEF-6022,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-6023,auth token parsing fails on refresh cycle; request validation failed for optional field; sev low,api-defect
+DEF-6024,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev low,api-defect
+DEF-6025,selector changed and login control is not visible; request validation failed for optional field; sev low,ui-defect
+DEF-6026,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-6027,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,test-data
+DEF-6028,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev medium,api-defect
+DEF-6029,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev low,ui-defect
+DEF-6030,service restart loop from config drift; timeout observed in nightly run; sev low,environment
+DEF-6031,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-6032,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-6033,serial handshake crc mismatch under load; state mismatch after retry logic; sev high,hardware-defect
+DEF-6034,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-6035,fixture payload omits country code in setup; intermittent failure with stale cache; sev low,test-data
+DEF-6036,fixture payload omits country code in setup; state mismatch after retry logic; sev high,test-data
+DEF-6037,selector changed and login control is not visible; request validation failed for optional field; sev medium,api-defect
+DEF-6038,selector changed and login control is not visible; intermittent failure with stale cache; sev low,api-defect
+DEF-6039,schema mismatch in response payload for posts api; state mismatch after retry logic; sev low,api-defect
+DEF-6040,device ping ack delayed beyond threshold; state mismatch after retry logic; sev medium,hardware-defect
+DEF-6041,database connection pool exhausted in qa; timeout observed in nightly run; sev low,environment
+DEF-6042,calibration register resets after firmware restart; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6043,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,hardware-defect
+DEF-6044,calibration register resets after firmware restart; timeout observed in nightly run; sev low,hardware-defect
+DEF-6045,seed user lacks expected privilege scope; request validation failed for optional field; sev medium,environment
+DEF-6046,fixture payload omits country code in setup; state mismatch after retry logic; sev high,test-data
+DEF-6047,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-6048,fixture payload omits country code in setup; request validation failed for optional field; sev medium,test-data
+DEF-6049,serial handshake crc mismatch under load; state mismatch after retry logic; sev medium,test-data
+DEF-6050,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-6051,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,api-defect
+DEF-6052,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-6053,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev low,api-defect
+DEF-6054,data refresh generated duplicate identifiers; request validation failed for optional field; sev low,test-data
+DEF-6055,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-6056,device ping ack delayed beyond threshold; request validation failed for optional field; sev low,hardware-defect
+DEF-6057,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-6058,serial handshake crc mismatch under load; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6059,seed user lacks expected privilege scope; state mismatch after retry logic; sev high,test-data
+DEF-6060,calibration register resets after firmware restart; request validation failed for optional field; sev high,hardware-defect
+DEF-6061,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-6062,device ping ack delayed beyond threshold; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6063,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-6064,database connection pool exhausted in qa; request validation failed for optional field; sev low,environment
+DEF-6065,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-6066,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-6067,schema mismatch in response payload for posts api; timeout observed in nightly run; sev high,api-defect
+DEF-6068,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-6069,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-6070,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-6071,serial handshake crc mismatch under load; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6072,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-6073,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,environment
+DEF-6074,input sanitization skipped for unicode payload; timeout observed in nightly run; sev high,ui-defect
+DEF-6075,fixture payload omits country code in setup; intermittent failure with stale cache; sev medium,test-data
+DEF-6076,calibration register resets after firmware restart; timeout observed in nightly run; sev low,hardware-defect
+DEF-6077,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-6078,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-6079,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,api-defect
+DEF-6080,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-6081,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev high,hardware-defect
+DEF-6082,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev high,api-defect
+DEF-6083,schema mismatch in response payload for posts api; timeout observed in nightly run; sev medium,api-defect
+DEF-6084,fixture payload omits country code in setup; request validation failed for optional field; sev low,test-data
+DEF-6085,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,hardware-defect
+DEF-6086,schema mismatch in response payload for posts api; state mismatch after retry logic; sev high,api-defect
+DEF-6087,service restart loop from config drift; request validation failed for optional field; sev low,environment
+DEF-6088,serial handshake crc mismatch under load; intermittent failure with stale cache; sev high,hardware-defect
+DEF-6089,input sanitization skipped for unicode payload; intermittent failure with stale cache; sev medium,ui-defect
+DEF-6090,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-6091,selector changed and login control is not visible; timeout observed in nightly run; sev medium,api-defect
+DEF-6092,service restart loop from config drift; intermittent failure with stale cache; sev high,environment
+DEF-6093,dashboard element render timing causes assertion failure; request validation failed for optional field; sev medium,ui-defect
+DEF-6094,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev medium,ui-defect
+DEF-6095,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-6096,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,ui-defect
+DEF-6097,serial handshake crc mismatch under load; intermittent failure with stale cache; sev low,hardware-defect
+DEF-6098,database connection pool exhausted in qa; intermittent failure with stale cache; sev high,environment
+DEF-6099,device ping ack delayed beyond threshold; request validation failed for optional field; sev high,hardware-defect
+DEF-6100,seed user lacks expected privilege scope; intermittent failure with stale cache; sev high,test-data
+DEF-6101,ci node resource saturation impacts test run; timeout observed in nightly run; sev low,environment
+DEF-6102,ci node resource saturation impacts test run; timeout observed in nightly run; sev medium,environment
+DEF-6103,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev low,api-defect
+DEF-6104,database connection pool exhausted in qa; request validation failed for optional field; sev medium,environment
+DEF-6105,seed user lacks expected privilege scope; timeout observed in nightly run; sev low,test-data
+DEF-6106,ci node resource saturation impacts test run; state mismatch after retry logic; sev low,environment
+DEF-6107,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,api-defect
+DEF-6108,fixture payload omits country code in setup; timeout observed in nightly run; sev high,test-data
+DEF-6109,schema mismatch in response payload for posts api; intermittent failure with stale cache; sev low,test-data
+DEF-6110,seed user lacks expected privilege scope; intermittent failure with stale cache; sev medium,api-defect
+DEF-6111,fixture payload omits country code in setup; intermittent failure with stale cache; sev low,test-data
+DEF-6112,ci node resource saturation impacts test run; state mismatch after retry logic; sev high,test-data
+DEF-6113,dashboard element render timing causes assertion failure; request validation failed for optional field; sev high,ui-defect
+DEF-6114,device ping ack delayed beyond threshold; request validation failed for optional field; sev low,hardware-defect
+DEF-6115,fixture payload omits country code in setup; state mismatch after retry logic; sev medium,test-data
+DEF-6116,calibration register resets after firmware restart; intermittent failure with stale cache; sev high,hardware-defect
+DEF-6117,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-6118,calibration register resets after firmware restart; request validation failed for optional field; sev medium,hardware-defect
+DEF-6119,serial handshake crc mismatch under load; state mismatch after retry logic; sev low,hardware-defect
+DEF-6120,selector changed and login control is not visible; timeout observed in nightly run; sev high,ui-defect
+DEF-6121,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,ui-defect
+DEF-6122,auth token parsing fails on refresh cycle; request validation failed for optional field; sev high,api-defect
+DEF-6123,calibration register resets after firmware restart; request validation failed for optional field; sev low,hardware-defect
+DEF-6124,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev high,api-defect
+DEF-6125,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev low,api-defect
+DEF-6126,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev low,api-defect
+DEF-6127,serial handshake crc mismatch under load; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6128,data refresh generated duplicate identifiers; timeout observed in nightly run; sev low,test-data
+DEF-6129,schema mismatch in response payload for posts api; request validation failed for optional field; sev medium,api-defect
+DEF-6130,input sanitization skipped for unicode payload; state mismatch after retry logic; sev medium,ui-defect
+DEF-6131,fixture payload omits country code in setup; intermittent failure with stale cache; sev medium,test-data
+DEF-6132,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-6133,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-6134,seed user lacks expected privilege scope; intermittent failure with stale cache; sev low,test-data
+DEF-6135,auth token parsing fails on refresh cycle; request validation failed for optional field; sev medium,api-defect
+DEF-6136,database connection pool exhausted in qa; timeout observed in nightly run; sev medium,environment
+DEF-6137,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev medium,api-defect
+DEF-6138,data refresh generated duplicate identifiers; request validation failed for optional field; sev medium,test-data
+DEF-6139,dashboard element render timing causes assertion failure; request validation failed for optional field; sev low,ui-defect
+DEF-6140,seed user lacks expected privilege scope; timeout observed in nightly run; sev high,ui-defect
+DEF-6141,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-6142,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6143,dashboard element render timing causes assertion failure; state mismatch after retry logic; sev low,ui-defect
+DEF-6144,database connection pool exhausted in qa; request validation failed for optional field; sev high,environment
+DEF-6145,serial handshake crc mismatch under load; timeout observed in nightly run; sev high,hardware-defect
+DEF-6146,data refresh generated duplicate identifiers; state mismatch after retry logic; sev low,test-data
+DEF-6147,data refresh generated duplicate identifiers; timeout observed in nightly run; sev high,test-data
+DEF-6148,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,hardware-defect
+DEF-6149,fixture payload omits country code in setup; state mismatch after retry logic; sev low,test-data
+DEF-6150,dashboard element render timing causes assertion failure; intermittent failure with stale cache; sev high,api-defect
+DEF-6151,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-6152,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev high,api-defect
+DEF-6153,selector changed and login control is not visible; request validation failed for optional field; sev medium,ui-defect
+DEF-6154,calibration register resets after firmware restart; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-6155,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev high,api-defect
+DEF-6156,create endpoint returns 500 when idempotency key repeats; request validation failed for optional field; sev medium,api-defect
+DEF-6157,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev medium,test-data
+DEF-6158,create endpoint returns 500 when idempotency key repeats; timeout observed in nightly run; sev medium,api-defect
+DEF-6159,seed user lacks expected privilege scope; request validation failed for optional field; sev high,test-data
+DEF-6160,selector changed and login control is not visible; state mismatch after retry logic; sev low,environment
+DEF-6161,selector changed and login control is not visible; intermittent failure with stale cache; sev high,ui-defect
+DEF-6162,database connection pool exhausted in qa; state mismatch after retry logic; sev high,environment
+DEF-6163,service restart loop from config drift; timeout observed in nightly run; sev medium,environment
+DEF-6164,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-6165,service restart loop from config drift; state mismatch after retry logic; sev high,environment
+DEF-6166,input sanitization skipped for unicode payload; request validation failed for optional field; sev low,ui-defect
+DEF-6167,create endpoint returns 500 when idempotency key repeats; intermittent failure with stale cache; sev medium,api-defect
+DEF-6168,service restart loop from config drift; request validation failed for optional field; sev low,test-data
+DEF-6169,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev medium,api-defect
+DEF-6170,auth token parsing fails on refresh cycle; state mismatch after retry logic; sev high,api-defect
+DEF-6171,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev high,ui-defect
+DEF-6172,dashboard element render timing causes assertion failure; timeout observed in nightly run; sev medium,hardware-defect
+DEF-6173,serial handshake crc mismatch under load; timeout observed in nightly run; sev low,hardware-defect
+DEF-6174,fixture payload omits country code in setup; state mismatch after retry logic; sev high,test-data
+DEF-6175,fixture payload omits country code in setup; request validation failed for optional field; sev high,test-data
+DEF-6176,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,ui-defect
+DEF-6177,input sanitization skipped for unicode payload; timeout observed in nightly run; sev low,ui-defect
+DEF-6178,service restart loop from config drift; timeout observed in nightly run; sev high,hardware-defect
+DEF-6179,device ping ack delayed beyond threshold; request validation failed for optional field; sev low,hardware-defect
+DEF-6180,database connection pool exhausted in qa; request validation failed for optional field; sev medium,environment
+DEF-6181,auth token parsing fails on refresh cycle; intermittent failure with stale cache; sev high,ui-defect
+DEF-6182,device ping ack delayed beyond threshold; timeout observed in nightly run; sev high,hardware-defect
+DEF-6183,service restart loop from config drift; request validation failed for optional field; sev high,api-defect
+DEF-6184,data refresh generated duplicate identifiers; state mismatch after retry logic; sev low,hardware-defect
+DEF-6185,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,environment
+DEF-6186,ci node resource saturation impacts test run; request validation failed for optional field; sev medium,environment
+DEF-6187,device ping ack delayed beyond threshold; request validation failed for optional field; sev medium,hardware-defect
+DEF-6188,create endpoint returns 500 when idempotency key repeats; state mismatch after retry logic; sev low,api-defect
+DEF-6189,device ping ack delayed beyond threshold; intermittent failure with stale cache; sev low,hardware-defect
+DEF-6190,device ping ack delayed beyond threshold; timeout observed in nightly run; sev low,environment
+DEF-6191,ci node resource saturation impacts test run; intermittent failure with stale cache; sev high,environment
+DEF-6192,ci node resource saturation impacts test run; intermittent failure with stale cache; sev low,environment
+DEF-6193,auth token parsing fails on refresh cycle; timeout observed in nightly run; sev medium,api-defect
+DEF-6194,serial handshake crc mismatch under load; intermittent failure with stale cache; sev medium,hardware-defect
+DEF-6195,service restart loop from config drift; state mismatch after retry logic; sev low,environment
+DEF-6196,device ping ack delayed beyond threshold; state mismatch after retry logic; sev low,hardware-defect
+DEF-6197,schema mismatch in response payload for posts api; state mismatch after retry logic; sev medium,ui-defect
+DEF-6198,input sanitization skipped for unicode payload; state mismatch after retry logic; sev high,ui-defect
+DEF-6199,auth token parsing fails on refresh cycle; request validation failed for optional field; sev medium,api-defect

@@ -1,0 +1,17 @@
+REQ-AUTH-LLM-001
+Title: User Login and Session Lockout
+
+Business Requirement:
+- A registered user can sign in with valid username and password.
+- The login form validates missing fields and invalid credentials.
+- After 5 consecutive failed attempts, account is locked for 15 minutes.
+- Locked user receives a clear lockout message with retry time guidance.
+- Successful login redirects to dashboard and displays user display name.
+- Session expires after 20 minutes of inactivity and user must log in again.
+
+Acceptance Criteria:
+1) Positive login flow works for valid user.
+2) Negative login flow rejects invalid credentials.
+3) Boundary behavior at exactly 5 failed attempts triggers lockout.
+4) API endpoint /auth/login returns 200 for success, 401 for invalid, 423 for lockout.
+5) Audit event is logged for each login attempt.

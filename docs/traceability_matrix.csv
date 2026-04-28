@@ -1,0 +1,5 @@
+requirement_id,description,feature_file,scenario_name,test_module,markers,evidence
+REQ-AUTH-001,Authorized user can log in and view dashboard,tests/features/ui/login.feature,Successful login redirects to dashboard,tests/test_ui_bdd.py,"smoke,ui",reports/allure-results
+REQ-API-001,Client can retrieve posts list,tests/features/api/api.feature,Retrieve all posts,tests/test_api_bdd.py,"regression,api",reports/allure-results
+REQ-API-002,Client can create post resource,tests/features/api/api.feature,Create a post,tests/test_api_bdd.py,"regression,api",reports/allure-results
+REQ-HW-001,Control system receives deterministic ping response,tests/features/hardware/sample_device.feature,Device responds to ping,tests/test_hardware_bdd.py,"regression,hardware",reports/allure-results

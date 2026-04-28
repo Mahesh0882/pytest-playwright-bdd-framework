@@ -1,0 +1,112 @@
+name: BDD Automation CI
+
+on:
+  push:
+    branches: ["main", "master", "develop", "feature/**"]
+  pull_request:
+    branches: ["main", "master", "develop"]
+
+jobs:
+  quality-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tooling
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pre-commit pip-audit
+
+      - name: Run pre-commit checks
+        run: |
+          pre-commit run --all-files
+
+      - name: Dependency security audit
+        run: |
+          pip-audit
+
+  test:
+    needs: quality-gates
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11"]
+        browser: ["chromium"]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          python -m playwright install --with-deps ${{ matrix.browser }}
+
+      - name: Run tests
+        env:
+          CONTRACT_MODE: check
+          PUBLISH_TEST_MGMT: "false"
+        run: |
+          python -m pytest --env=dev --browser=${{ matrix.browser }} -m "not flaky" -n auto
+
+      - name: Run AI optimization summary
+        if: always()
+        run: |
+          python -m ai.run_ai_optimization full-summary --output-file reports/ai-optimization-summary.json
+
+      - name: Enforce release quality gates
+        if: always()
+        env:
+          GATE_MIN_PASS_RATE_PCT: "95"
+          GATE_MAX_FAILED_TESTS: "0"
+          GATE_MAX_A11Y_VIOLATIONS: "20"
+        run: |
+          python tools/release_gate.py
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pytest-html-report
+          path: reports/report.html
+
+      - name: Upload Allure results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: reports/allure-results
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: framework-artifacts
+          path: reports/artifacts
+
+      - name: Upload AI optimization summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-optimization-summary
+          path: reports/ai-optimization-summary.json
+
+      - name: Upload audit and observability
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-observability
+          path: reports/audit

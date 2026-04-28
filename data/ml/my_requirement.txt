@@ -1,0 +1,5 @@
+Login should allow valid users.
+Invalid password should show error.
+After 5 failed attempts, lock account for 15 minutes.
+Successful login should redirect to dashboard.
+Session should expire after 20 minutes of inactivity.

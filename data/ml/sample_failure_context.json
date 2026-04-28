@@ -1,0 +1,19 @@
+{
+  "test_name": "tests/test_ui_bdd.py::test_successful_login_redirects_to_dashboard",
+  "suite": "ui-regression",
+  "env": "qa",
+  "build_id": "build-2026-04-27-001",
+  "failed_step": "Click submit login button",
+  "error_message": "Timeout 10000ms exceeded while waiting for locator '#login-button' to be visible",
+  "observed_behavior": "Login button remains disabled after valid username/password entry",
+  "expected_behavior": "Login button enabled and click redirects to dashboard",
+  "recent_changes": [
+    "Frontend login component refactor",
+    "Form validation debounce introduced"
+  ],
+  "attachments": [
+    "reports/artifacts/screenshots/tests_test_ui_bdd_py_test_successful_login_redirects_to_dashboard.png",
+    "reports/logs/tests_test_ui_bdd_py_test_successful_login_redirects_to_dashboard.json.log",
+    "reports/artifacts/traces/tests_test_ui_bdd_py_test_successful_login_redirects_to_dashboard.zip"
+  ]
+}

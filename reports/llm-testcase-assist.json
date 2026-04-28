@@ -1,0 +1,126 @@
+{
+  "model": "qwen2.5:7b-instruct",
+  "requirements_file": "data/ml/my_requirement.txt",
+  "requirement_excerpt": "Login should allow valid users.\nInvalid password should show error.\nAfter 5 failed attempts, lock account for 15 minutes.\nSuccessful login should redirect to dashboard.\nSession should expire after 20 minutes of inactivity.\n",
+  "generated_test_cases_count": 5,
+  "generated_test_cases": [
+    {
+      "id": "TC-001",
+      "title": "Valid User Login",
+      "preconditions": [
+        "User has a valid account"
+      ],
+      "steps": [
+        "Enter correct username",
+        "Enter correct password",
+        "Click login button"
+      ],
+      "expected_results": [
+        "Login successful",
+        "Redirect to dashboard"
+      ],
+      "type": "positive",
+      "priority": "p0"
+    },
+    {
+      "id": "TC-002",
+      "title": "Invalid Password Login",
+      "preconditions": [
+        "User has a valid account",
+        "Enter correct username"
+      ],
+      "steps": [
+        "Enter incorrect password",
+        "Click login button"
+      ],
+      "expected_results": [
+        "Error message displayed: 'Incorrect password'",
+        "Login unsuccessful"
+      ],
+      "type": "negative",
+      "priority": "p0"
+    },
+    {
+      "id": "TC-003",
+      "title": "Failed Login Attempts",
+      "preconditions": [
+        "User has a valid account",
+        "Enter correct username"
+      ],
+      "steps": [
+        "Enter incorrect password and click login button",
+        "Enter incorrect password and click login button",
+        "Enter incorrect password and click login button",
+        "Enter incorrect password and click login button",
+        "Enter incorrect password and click login button"
+      ],
+      "expected_results": [
+        "Error message displayed: 'Incorrect password'",
+        "Login unsuccessful",
+        "Account locked for 15 minutes"
+      ],
+      "type": "negative",
+      "priority": "p0"
+    },
+    {
+      "id": "TC-004",
+      "title": "Successful Login After Lockout",
+      "preconditions": [
+        "User account is locked due to 5 failed attempts",
+        "Wait for 15 minutes"
+      ],
+      "steps": [
+        "Enter correct username",
+        "Enter correct password",
+        "Click login button"
+      ],
+      "expected_results": [
+        "Login successful",
+        "Redirect to dashboard"
+      ],
+      "type": "positive",
+      "priority": "p0"
+    },
+    {
+      "id": "TC-005",
+      "title": "Session Expiry After Inactivity",
+      "preconditions": [
+        "User is logged in"
+      ],
+      "steps": [
+        "Wait for 20 minutes without any activity",
+        "Try to access a page that requires login"
+      ],
+      "expected_results": [
+        "Login prompt displayed",
+        "Session expired"
+      ],
+      "type": "negative",
+      "priority": "p1"
+    }
+  ],
+  "rubric_scores": {
+    "instruction_following": 4,
+    "truthfulness": 5,
+    "correctness": 5,
+    "verbosity": 3,
+    "writing_quality": 4,
+    "overall_quality": 4
+  },
+  "issues": [
+    "The test case TC-001 and TC-002 are not strictly following the requirement of session expiry after inactivity.",
+    "TC-004 does not cover the scenario where a user tries to log in immediately after the lockout period."
+  ],
+  "hallucination_risks": [
+    "The test case TC-003 assumes that the account is locked after 5 failed attempts, but it should explicitly state this behavior.",
+    "TC-004 does not cover the scenario where a user tries to log in immediately after the lockout period."
+  ],
+  "recommendations": [
+    "Ensure all test cases strictly follow the requirement of session expiry after 20 minutes of inactivity.",
+    "Add a test case for immediate login attempt after the lockout period (TC-004)."
+  ],
+  "system_prompts": {
+    "generation": "ai.llm_testcase_assistant.TESTCASE_SYSTEM_PROMPT",
+    "rubric": "ai.llm_testcase_assistant.RUBRIC_SYSTEM_PROMPT"
+  }
+}

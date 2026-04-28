@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+reports/allure-results/
+reports/artifacts/
+reports/logs/
+reports/report.html
+reports/audit/
+data/reliability_history.json
+.venv_local/
+*.pyc

@@ -1,0 +1,82 @@
+environments:
+  dev:
+    ui:
+      base_url: "https://example.local/login"
+      enterprise:
+        locale: "en-US"
+        timezone_id: "UTC"
+        ignore_https_errors: false
+        slow_mo_ms: 0
+        extra_http_headers: {}
+        proxy: {}
+        auth_mode: "basic" # basic|sso|saml|oidc
+        mfa_bypass_enabled: true
+        frame_default_timeout_ms: 10000
+    api:
+      base_url: "mock://jsonplaceholder"
+      contract_mode: "check" # check|update
+    hardware:
+      transport: "simulator"
+      endpoint: "tcp://127.0.0.1:9999"
+    secrets:
+      api_token: ""
+      jira_base_url: ""
+      jira_email: ""
+      jira_api_token: ""
+      zephyr_base_url: ""
+      zephyr_api_token: ""
+      evidence_signing_key: ""
+  qa:
+    ui:
+      base_url: "https://qa.example.local/login"
+      enterprise:
+        locale: "en-US"
+        timezone_id: "UTC"
+        ignore_https_errors: true
+        slow_mo_ms: 0
+        extra_http_headers: {}
+        proxy: {}
+        auth_mode: "sso"
+        mfa_bypass_enabled: false
+        frame_default_timeout_ms: 10000
+    api:
+      base_url: "mock://jsonplaceholder"
+      contract_mode: "check" # check|update
+    hardware:
+      transport: "simulator"
+      endpoint: "tcp://127.0.0.1:9999"
+    secrets:
+      api_token: ""
+      jira_base_url: ""
+      jira_email: ""
+      jira_api_token: ""
+      zephyr_base_url: ""
+      zephyr_api_token: ""
+      evidence_signing_key: ""
+  prod:
+    ui:
+      base_url: "https://prod.example.local/login"
+      enterprise:
+        locale: "en-US"
+        timezone_id: "UTC"
+        ignore_https_errors: false
+        slow_mo_ms: 0
+        extra_http_headers: {}
+        proxy: {}
+        auth_mode: "sso"
+        mfa_bypass_enabled: false
+        frame_default_timeout_ms: 10000
+    api:
+      base_url: "mock://jsonplaceholder"
+      contract_mode: "check" # check|update
+    hardware:
+      transport: "simulator"
+      endpoint: "tcp://127.0.0.1:9999"
+    secrets:
+      api_token: ""
+      jira_base_url: ""
+      jira_email: ""
+      jira_api_token: ""
+      zephyr_base_url: ""
+      zephyr_api_token: ""
+      evidence_signing_key: ""
