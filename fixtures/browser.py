@@ -13,6 +13,13 @@ from core.constants import TRACES_DIR, VIDEOS_DIR
 from core.config import RuntimeConfig
 
 
+def _resolve_browser_name(browser_option: str | list[str] | None) -> str:
+    """Normalize pytest-playwright's optional repeatable browser option."""
+    if isinstance(browser_option, list):
+        return browser_option[0] if browser_option else "chromium"
+    return browser_option or "chromium"
+
+
 @pytest.fixture(scope="session")
 def playwright_instance() -> Generator[Playwright, None, None]:
     with sync_playwright() as playwright:
@@ -26,7 +33,7 @@ def browser(
     runtime_config: RuntimeConfig,
 ) -> Generator[Browser, None, None]:
     browser_option = pytestconfig.getoption("browser")
-    browser_name = browser_option[0] if isinstance(browser_option, list) else browser_option
+    browser_name = _resolve_browser_name(browser_option)
     headless = not pytestconfig.getoption("headed")
     logger = logging.getLogger(__name__)
 
