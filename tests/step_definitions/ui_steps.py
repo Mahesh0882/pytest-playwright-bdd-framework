@@ -11,8 +11,7 @@ from pages.login_page import LoginPage
 
 @given("the login page is open")
 def open_login_page(page, runtime_config: RuntimeConfig) -> None:
-    LoginPage(page).navigate(runtime_config.ui["base_url"])
-    # Demo app route used by this sample framework.
+    # The sample login scenario is self-contained so it can run without DNS/network access.
     page.set_content(
         """
         <html><body>
