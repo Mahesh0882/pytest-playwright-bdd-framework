@@ -120,7 +120,7 @@ class BasePage:
         if token.strategy != "js":
             return token
         selector = self._parse_js_query_selector(token.value)
-        hook_id = hashlib.sha1(token.value.encode("utf-8")).hexdigest()[:12]
+        hook_id = hashlib.sha256(token.value.encode("utf-8")).hexdigest()[:12]
         script = (
             "((payload) => {"
             "  const selector = payload.selector;"
