@@ -2,9 +2,14 @@
 
 from __future__ import annotations
 
+from collections.abc import Generator
 from typing import Any
 
+import pytest
+
 from tests import conftest
+
+SCAN_CLOSED_STATES: list[bool] = []
 
 
 class FakePage:
@@ -13,6 +18,20 @@ class FakePage:
 
     def is_closed(self) -> bool:
         return self._closed
+
+    def close(self) -> None:
+        self._closed = True
+
+    def evaluate(self, script: str) -> dict[str, Any]:
+        SCAN_CLOSED_STATES.append(self._closed)
+        return {"url": "about:blank", "title": "", "violation_count": 0, "violations": []}
+
+
+@pytest.fixture
+def page() -> Generator[FakePage, None, None]:
+    fake_page = FakePage()
+    yield fake_page
+    fake_page.close()
 
 
 class FakeNode:
@@ -75,3 +94,11 @@ def test_accessibility_audit_does_not_request_page_when_disabled(monkeypatch) ->
 
     assert request.requested_fixtures == []
     assert not hasattr(request.config, "_a11y_results")
+
+
+def test_accessibility_audit_uses_page_fixture_before_teardown(page: FakePage) -> None:
+    assert not page.is_closed()
+
+
+def test_accessibility_audit_scanned_page_before_fixture_closed() -> None:
+    assert SCAN_CLOSED_STATES == [False]
