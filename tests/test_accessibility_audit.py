@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from collections.abc import Generator
 from typing import Any
 
 from tests import conftest
@@ -43,10 +42,6 @@ class FakeRequest:
         return self.page
 
 
-def _run_accessibility_fixture(request: FakeRequest) -> Generator[None, None, None]:
-    return conftest.accessibility_audit.__pytest_wrapped__.obj(request)
-
-
 def test_accessibility_audit_resolves_page_before_yield(monkeypatch) -> None:
     page = FakePage()
     request = FakeRequest(fixturenames=["page"], page=page)
@@ -59,15 +54,11 @@ def test_accessibility_audit_resolves_page_before_yield(monkeypatch) -> None:
     monkeypatch.setenv("ENABLE_A11Y_SCAN", "true")
     monkeypatch.setattr(conftest, "scan_accessibility", fake_scan_accessibility)
 
-    fixture = _run_accessibility_fixture(request)
-    next(fixture)
+    page_obj = conftest._get_page_for_accessibility_audit(request)
 
     assert request.requested_fixtures == ["page"]
 
-    try:
-        next(fixture)
-    except StopIteration:
-        pass
+    conftest._record_accessibility_audit(request, page_obj)
 
     assert scanned_closed_states == [False]
     assert request.config._a11y_results[0]["nodeid"] == request.node.nodeid
@@ -79,13 +70,8 @@ def test_accessibility_audit_does_not_request_page_when_disabled(monkeypatch) ->
 
     monkeypatch.setenv("ENABLE_A11Y_SCAN", "false")
 
-    fixture = _run_accessibility_fixture(request)
-    next(fixture)
-
-    try:
-        next(fixture)
-    except StopIteration:
-        pass
+    page_obj = conftest._get_page_for_accessibility_audit(request)
+    conftest._record_accessibility_audit(request, page_obj)
 
     assert request.requested_fixtures == []
     assert not hasattr(request.config, "_a11y_results")
