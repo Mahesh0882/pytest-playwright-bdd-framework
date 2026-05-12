@@ -71,13 +71,27 @@ def synthetic_data_factory(request: pytest.FixtureRequest) -> Generator[Syntheti
 
 @pytest.fixture(scope="function", autouse=True)
 def accessibility_audit(request: pytest.FixtureRequest) -> Generator[None, None, None]:
+    page_obj = _get_page_for_accessibility_audit(request)
+
     yield
-    if "page" not in request.fixturenames:
-        return
-    if os.getenv("ENABLE_A11Y_SCAN", "true").strip().lower() not in {"1", "true", "yes", "y"}:
-        return
-    page_obj = request.node.funcargs.get("page")
+
+    _record_accessibility_audit(request, page_obj)
+
+
+def _accessibility_scan_enabled() -> bool:
+    return os.getenv("ENABLE_A11Y_SCAN", "true").strip().lower() in {"1", "true", "yes", "y"}
+
+
+def _get_page_for_accessibility_audit(request: pytest.FixtureRequest):  # type: ignore[no-untyped-def]
+    if not _accessibility_scan_enabled() or "page" not in request.fixturenames:
+        return None
+    return request.getfixturevalue("page")
+
+
+def _record_accessibility_audit(request: pytest.FixtureRequest, page_obj) -> None:  # type: ignore[no-untyped-def]
     if not page_obj:
+        return
+    if getattr(page_obj, "is_closed", lambda: False)():
         return
     result = scan_accessibility(page_obj)
     result["nodeid"] = request.node.nodeid
