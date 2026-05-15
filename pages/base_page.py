@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import hashlib
+import re
 from typing import Callable
 
 from playwright.sync_api import Locator
@@ -22,6 +23,10 @@ class LocatorToken:
 
 class BasePage:
     """Base POM class with reusable browser actions."""
+
+    _JS_QUERY_SELECTOR_RE = re.compile(
+        r"^document\.querySelector(?:All)?\(\s*(?P<quote>['\"])(?P<selector>(?:\\.|(?!\1).)*)\1\s*\)$"
+    )
 
     def __init__(self, page: Page) -> None:
         self.page = page
@@ -60,6 +65,46 @@ class BasePage:
             return default
         return raw.strip().lower() in {"1", "true", "yes", "y"}
 
+    @classmethod
+    def _parse_js_query_selector(cls, expression: str) -> str:
+        match = cls._JS_QUERY_SELECTOR_RE.fullmatch(expression.strip())
+        if not match:
+            raise ValueError(
+                "JS locator supports only document.querySelector('<css>') "
+                "or document.querySelectorAll('<css>') expressions."
+            )
+        return cls._decode_js_string_literal(match.group("selector"))
+
+    @staticmethod
+    def _decode_js_string_literal(raw_value: str) -> str:
+        escapes = {
+            "'": "'",
+            '"': '"',
+            "\\": "\\",
+            "b": "\b",
+            "f": "\f",
+            "n": "\n",
+            "r": "\r",
+            "t": "\t",
+            "v": "\v",
+        }
+        decoded: list[str] = []
+        index = 0
+        while index < len(raw_value):
+            char = raw_value[index]
+            if char != "\\":
+                decoded.append(char)
+                index += 1
+                continue
+
+            index += 1
+            if index >= len(raw_value):
+                raise ValueError("JS locator selector has an unterminated escape sequence.")
+            escape = raw_value[index]
+            decoded.append(escapes.get(escape, escape))
+            index += 1
+        return "".join(decoded)
+
     def _resolve_locator_candidate(self, token: LocatorToken) -> Locator:
         if token.strategy == "css":
             return self.page.locator(token.value)
@@ -95,19 +140,19 @@ class BasePage:
     def _materialize_js_hook_if_needed(self, token: LocatorToken) -> LocatorToken:
         if token.strategy != "js":
             return token
-        hook_id = hashlib.sha1(token.value.encode("utf-8")).hexdigest()[:12]
+        selector = self._parse_js_query_selector(token.value)
+        hook_id = hashlib.sha256(selector.encode("utf-8")).hexdigest()[:16]
         script = (
             "((payload) => {"
-            "  const expr = payload.expr;"
+            "  const selector = payload.selector;"
             "  const hookId = payload.hookId;"
-            "  const el = eval(expr);"
-            "  const target = Array.isArray(el) ? el[0] : el;"
+            "  const target = document.querySelector(selector);"
             "  if (!(target instanceof Element)) return false;"
             "  target.setAttribute('data-js-hook-id', hookId);"
             "  return true;"
             "})"
         )
-        ok = self.page.evaluate(script, {"expr": token.value, "hookId": hook_id})
+        ok = self.page.evaluate(script, {"selector": selector, "hookId": hook_id})
         if not ok:
             raise ValueError(f"JS locator did not resolve to an element: {token.value}")
         return LocatorToken(strategy="css", value=f"[data-js-hook-id='{hook_id}']")
