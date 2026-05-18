@@ -2,14 +2,21 @@
 
 from __future__ import annotations
 
+import ast
 from dataclasses import dataclass
-import hashlib
+import re
 from typing import Callable
 
 from playwright.sync_api import Locator
 from playwright.sync_api import Page, expect
 
 from core.constants import DEFAULT_TIMEOUT_MS
+
+_JS_STRING_LITERAL = r"""(?P<selector>'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*")"""
+_JS_QUERY_SELECTOR_PATTERN = re.compile(
+    rf"^document\s*\.\s*(?:querySelector|querySelectorAll)\s*\(\s*{_JS_STRING_LITERAL}"
+    r"\s*\)\s*(?:\[\s*0\s*\])?\s*$"
+)
 
 
 @dataclass(frozen=True)
@@ -95,22 +102,19 @@ class BasePage:
     def _materialize_js_hook_if_needed(self, token: LocatorToken) -> LocatorToken:
         if token.strategy != "js":
             return token
-        hook_id = hashlib.sha1(token.value.encode("utf-8")).hexdigest()[:12]
-        script = (
-            "((payload) => {"
-            "  const expr = payload.expr;"
-            "  const hookId = payload.hookId;"
-            "  const el = eval(expr);"
-            "  const target = Array.isArray(el) ? el[0] : el;"
-            "  if (!(target instanceof Element)) return false;"
-            "  target.setAttribute('data-js-hook-id', hookId);"
-            "  return true;"
-            "})"
-        )
-        ok = self.page.evaluate(script, {"expr": token.value, "hookId": hook_id})
-        if not ok:
-            raise ValueError(f"JS locator did not resolve to an element: {token.value}")
-        return LocatorToken(strategy="css", value=f"[data-js-hook-id='{hook_id}']")
+        match = _JS_QUERY_SELECTOR_PATTERN.fullmatch(token.value)
+        if not match:
+            raise ValueError(
+                "JS locator only supports document.querySelector('<css>') "
+                "or document.querySelectorAll('<css>') without executable JavaScript."
+            )
+        try:
+            selector = ast.literal_eval(match.group("selector"))
+        except (SyntaxError, ValueError) as exc:
+            raise ValueError(f"JS locator contains an invalid selector literal: {token.value}") from exc
+        if not isinstance(selector, str) or not selector.strip():
+            raise ValueError(f"JS locator contains an empty selector: {token.value}")
+        return LocatorToken(strategy="css", value=selector)
 
     def _try_with_fallbacks(self, selector_expression: str, action: Callable[[Locator], None]) -> None:
         candidates = [part.strip() for part in selector_expression.split("||") if part.strip()]
