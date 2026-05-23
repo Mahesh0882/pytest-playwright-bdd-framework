@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-import hashlib
+import re
 from typing import Callable
 
 from playwright.sync_api import Locator
@@ -22,6 +22,14 @@ class LocatorToken:
 
 class BasePage:
     """Base POM class with reusable browser actions."""
+
+    _JS_STRING_LITERAL = r"""(?P<selector>'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*")"""
+    _JS_QUERY_SELECTOR_RE = re.compile(
+        rf"^document\s*\.\s*querySelector\s*\(\s*{_JS_STRING_LITERAL}\s*\)\s*$"
+    )
+    _JS_QUERY_SELECTOR_ALL_FIRST_RE = re.compile(
+        rf"^document\s*\.\s*querySelectorAll\s*\(\s*{_JS_STRING_LITERAL}\s*\)\s*\[\s*0\s*\]\s*$"
+    )
 
     def __init__(self, page: Page) -> None:
         self.page = page
@@ -92,25 +100,82 @@ class BasePage:
             return self.page.locator(host_selector.strip()).locator(inner_selector.strip())
         raise ValueError(f"Unsupported locator strategy '{token.strategy}'.")
 
+    @staticmethod
+    def _decode_js_string_literal(literal: str) -> str:
+        quote = literal[0]
+        if quote not in {"'", '"'} or literal[-1] != quote:
+            raise ValueError("JS locator CSS selector must be a quoted string literal.")
+
+        chars: list[str] = []
+        index = 1
+        end = len(literal) - 1
+        while index < end:
+            char = literal[index]
+            if char != "\\":
+                chars.append(char)
+                index += 1
+                continue
+
+            index += 1
+            if index >= end:
+                raise ValueError("JS locator CSS selector has an incomplete escape sequence.")
+            escaped = literal[index]
+            if escaped in {"'", '"', "\\", "/"}:
+                chars.append(escaped)
+                index += 1
+                continue
+            if escaped == "n":
+                chars.append("\n")
+                index += 1
+                continue
+            if escaped == "r":
+                chars.append("\r")
+                index += 1
+                continue
+            if escaped == "t":
+                chars.append("\t")
+                index += 1
+                continue
+            if escaped == "b":
+                chars.append("\b")
+                index += 1
+                continue
+            if escaped == "f":
+                chars.append("\f")
+                index += 1
+                continue
+            if escaped in {"x", "u"}:
+                width = 2 if escaped == "x" else 4
+                value = literal[index + 1 : index + 1 + width]
+                if len(value) != width or not all(ch in "0123456789abcdefABCDEF" for ch in value):
+                    raise ValueError("JS locator CSS selector has an invalid hex escape sequence.")
+                chars.append(chr(int(value, 16)))
+                index += 1 + width
+                continue
+
+            chars.append(escaped)
+            index += 1
+
+        return "".join(chars)
+
+    @classmethod
+    def _parse_js_query_selector(cls, expression: str) -> str:
+        for pattern in (cls._JS_QUERY_SELECTOR_RE, cls._JS_QUERY_SELECTOR_ALL_FIRST_RE):
+            match = pattern.match(expression)
+            if match:
+                selector = cls._decode_js_string_literal(match.group("selector"))
+                if not selector.strip():
+                    raise ValueError("JS locator querySelector requires a non-empty CSS selector.")
+                return selector
+        raise ValueError(
+            "JS locators only support document.querySelector('<css>') "
+            "or document.querySelectorAll('<css>')[0]."
+        )
+
     def _materialize_js_hook_if_needed(self, token: LocatorToken) -> LocatorToken:
         if token.strategy != "js":
             return token
-        hook_id = hashlib.sha1(token.value.encode("utf-8")).hexdigest()[:12]
-        script = (
-            "((payload) => {"
-            "  const expr = payload.expr;"
-            "  const hookId = payload.hookId;"
-            "  const el = eval(expr);"
-            "  const target = Array.isArray(el) ? el[0] : el;"
-            "  if (!(target instanceof Element)) return false;"
-            "  target.setAttribute('data-js-hook-id', hookId);"
-            "  return true;"
-            "})"
-        )
-        ok = self.page.evaluate(script, {"expr": token.value, "hookId": hook_id})
-        if not ok:
-            raise ValueError(f"JS locator did not resolve to an element: {token.value}")
-        return LocatorToken(strategy="css", value=f"[data-js-hook-id='{hook_id}']")
+        return LocatorToken(strategy="css", value=self._parse_js_query_selector(token.value))
 
     def _try_with_fallbacks(self, selector_expression: str, action: Callable[[Locator], None]) -> None:
         candidates = [part.strip() for part in selector_expression.split("||") if part.strip()]
