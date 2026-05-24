@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+import ast
 from dataclasses import dataclass
-import hashlib
+import re
 from typing import Callable
 
 from playwright.sync_api import Locator
@@ -18,6 +19,13 @@ class LocatorToken:
 
     strategy: str
     value: str
+
+
+_JS_STRING_LITERAL = r"""(?P<selector>"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')"""
+_JS_QUERY_SELECTOR_PATTERNS = (
+    re.compile(rf"^document\.querySelector\(\s*{_JS_STRING_LITERAL}\s*\)\s*;?$"),
+    re.compile(rf"^document\.querySelectorAll\(\s*{_JS_STRING_LITERAL}\s*\)\s*\[\s*0\s*\]\s*;?$"),
+)
 
 
 class BasePage:
@@ -60,6 +68,25 @@ class BasePage:
             return default
         return raw.strip().lower() in {"1", "true", "yes", "y"}
 
+    @staticmethod
+    def _parse_js_query_selector(raw_value: str) -> str:
+        value = raw_value.strip()
+        for pattern in _JS_QUERY_SELECTOR_PATTERNS:
+            match = pattern.match(value)
+            if not match:
+                continue
+            try:
+                selector = ast.literal_eval(match.group("selector"))
+            except (SyntaxError, ValueError) as exc:
+                raise ValueError(f"Invalid JS locator selector literal: {raw_value}") from exc
+            if not isinstance(selector, str) or not selector.strip():
+                raise ValueError("JS locator selector must be a non-empty CSS selector string.")
+            return selector
+        raise ValueError(
+            "JS locator supports only document.querySelector('<css>') or "
+            "document.querySelectorAll('<css>')[0] forms."
+        )
+
     def _resolve_locator_candidate(self, token: LocatorToken) -> Locator:
         if token.strategy == "css":
             return self.page.locator(token.value)
@@ -95,22 +122,7 @@ class BasePage:
     def _materialize_js_hook_if_needed(self, token: LocatorToken) -> LocatorToken:
         if token.strategy != "js":
             return token
-        hook_id = hashlib.sha1(token.value.encode("utf-8")).hexdigest()[:12]
-        script = (
-            "((payload) => {"
-            "  const expr = payload.expr;"
-            "  const hookId = payload.hookId;"
-            "  const el = eval(expr);"
-            "  const target = Array.isArray(el) ? el[0] : el;"
-            "  if (!(target instanceof Element)) return false;"
-            "  target.setAttribute('data-js-hook-id', hookId);"
-            "  return true;"
-            "})"
-        )
-        ok = self.page.evaluate(script, {"expr": token.value, "hookId": hook_id})
-        if not ok:
-            raise ValueError(f"JS locator did not resolve to an element: {token.value}")
-        return LocatorToken(strategy="css", value=f"[data-js-hook-id='{hook_id}']")
+        return LocatorToken(strategy="css", value=self._parse_js_query_selector(token.value))
 
     def _try_with_fallbacks(self, selector_expression: str, action: Callable[[Locator], None]) -> None:
         candidates = [part.strip() for part in selector_expression.split("||") if part.strip()]
